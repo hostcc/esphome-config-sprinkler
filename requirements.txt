@@ -1,2 +1,2 @@
-esphome==2026.11.0
+esphome==2026.11.1
 pillow==13.0.0
